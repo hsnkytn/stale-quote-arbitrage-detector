@@ -1,0 +1,3 @@
+Stale Quote Arbitrage Detector
+Arbitrage project
+Paper mode
